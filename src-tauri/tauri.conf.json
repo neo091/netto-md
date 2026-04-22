@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "md-reader",
+        "title": "Markdown Reader by neo091",
         "width": 800,
         "height": 600
       }
